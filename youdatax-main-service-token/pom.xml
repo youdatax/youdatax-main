@@ -11,13 +11,13 @@
       <dependency>
         <groupId>org.youdatax.core</groupId> 
         <artifactId>youdatax-core-lib-token</artifactId>  
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:crypto-common-lib"))  -->
       <dependency>
         <groupId>org.youdatax.core</groupId> 
         <artifactId>youdatax-core-lib-crypto</artifactId> 
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>  
   
 <!--      junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "jupiter" }-->

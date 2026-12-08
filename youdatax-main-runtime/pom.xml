@@ -11,67 +11,67 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-common</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:common:encryption-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-encryption</artifactId> 
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:http-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-http</artifactId> 
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:transaction-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId> 
         <artifactId>youdatax-core-spi-transaction</artifactId>   
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:transaction-datasource-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId> 
         <artifactId>youdatax-core-spi-transaction-datasource</artifactId>     
-        <version>0.0.3.2</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:http-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-lib-http</artifactId> 
-        <version>0.0.4.1</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:json-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
-        <artifactId>youdatax-core-lib-json</artifactId>   
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-core-lib-json</artifactId>     
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:query-lib"))-->
        <dependency>
         <groupId>org.youdatax.core</groupId>
-        <artifactId>youdatax-core-lib-query</artifactId>   
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-core-lib-query</artifactId>    
+        <version>0.1.5.0</version>
       </dependency>   
 <!--    implementation(project(":core:common:lib:transform-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-lib-transform</artifactId>  
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:common:lib:validator-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-json-validator</artifactId> 
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:encryption-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-encryption</artifactId>  
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
             
 <!--    testImplementation(project(":core:common:junit"))-->

@@ -11,31 +11,31 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-cel</artifactId> 
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>  
 <!--    api(project(":spi:common:transaction-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-transaction</artifactId> 
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>  
 <!--    api(project(":spi:control-plane:control-plane-spi"))-->
       <dependency>
         <groupId>org.youdatax.controlp</groupId>
-        <artifactId>youdatax-control-plane-spi</artifactId> 
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-control-plane-spi</artifactId>  
+        <version>0.1.5.0</version>
       </dependency>  
 <!--    api(project(":spi:policy-monitor:policy-monitor-spi"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-spi-policy-monitor</artifactId>  
-        <version>0.0.4.1</version>
+        <version>0.1.5.0</version>
       </dependency>  
 <!--    implementation(project(":core:common:lib:store-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-store</artifactId> 
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>  
 <!--    implementation(libs.cel)
 cel = { module = "dev.cel:cel", version.ref = "cel" }-->

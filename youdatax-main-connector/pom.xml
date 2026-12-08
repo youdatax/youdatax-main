@@ -11,25 +11,25 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-participant-agent</artifactId> 
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency> 
 <!--    implementation(project(":core:common:lib:http-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
-        <artifactId>youdatax-common-lib-http</artifactId>  
-        <version>0.0.4.1</version>
+        <artifactId>youdatax-common-lib-http</artifactId>   
+        <version>0.1.5.0</version>
       </dependency>     
 <!--    implementation(project(":core:common:lib:keys-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId> 
         <artifactId>youdatax-core-lib-keys</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>     
 <!--    implementation(project(":core:common:lib:policy-engine-lib"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-lib-policy-engine</artifactId> 
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency> 
 <!--    implementation(libs.bouncyCastle.bcpkixJdk18on)
     bouncyCastle-bcpkixJdk18on = { module = "org.bouncycastle:bcpkix-jdk18on", version.ref = "bouncyCastle-jdk18on" }-->
