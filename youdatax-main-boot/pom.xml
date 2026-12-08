@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.main</groupId>
   <artifactId>youdatax-main-boot</artifactId>
-  <version>0.1.6-SNAPSHOT</version>
+  <version>0.1.6.0</version>
   <name>yospace-core-common-boot</name>
   <description>yospace-core-common-boot</description>
 
@@ -23,7 +23,7 @@
       <dependency>
         <groupId>org.youdatax.main</groupId>
         <artifactId>youdatax-main-lib-boot</artifactId> 
-        <version>0.1.6-SNAPSHOT</version>
+        <version>0.1.6.0</version>
       </dependency> 
 <!--    implementation(libs.opentelemetry.api)  
 opentelemetry-api = { module = "io.opentelemetry:opentelemetry-api", version.ref = "opentelemetry" }-->
