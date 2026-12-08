@@ -2,28 +2,28 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.main</groupId>
   <artifactId>youdatax-main-service-task</artifactId>
-  <version>0.0.5.0</version>
+  <version>0.1.6.0</version>
   <name>yospace-core-common-boot</name>
   <description>yospace-core-common-boot</description>
 
   <dependencies>
 <!--    api(project(":spi:common:task-spi"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-spi-task</artifactId>  
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-spi-task</artifactId>  
+        <version>0.1.4.0</version>
       </dependency>  
 <!--    api(project(":spi:common:transaction-spi"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-spi-transaction</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-spi-transaction</artifactId> 
+        <version>0.1.4.0</version>
       </dependency>     
 <!--    implementation(project(":core:common:lib:store-lib"))-->
       <dependency>
-        <groupId>com.yospace.common</groupId>
-        <artifactId>yospace-common-store-lib</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-lib-store</artifactId> 
+        <version>0.1.5.0</version>
       </dependency>  
           
 <!--    testImplementation(project(":core:common:lib:query-lib"))

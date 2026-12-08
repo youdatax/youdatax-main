@@ -2,34 +2,34 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.main</groupId>
   <artifactId>youdatax-main-connector</artifactId>
-  <version>0.0.5.0</version>
+  <version>0.1.6.0</version>
   <name>yospace-core-common-connector</name>
   <description>yospace-core-common-connector</description>
   
   <dependencies>
 <!--    api(project(":spi:common:participant-spi"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-spi-participant-agent</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-spi-participant-agent</artifactId> 
+        <version>0.1.4.0</version>
       </dependency> 
 <!--    implementation(project(":core:common:lib:http-lib"))-->
       <dependency>
-        <groupId>com.yospace.common</groupId>
-        <artifactId>yospace-common-http-lib</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.common</groupId>
+        <artifactId>youdatax-common-lib-http</artifactId>   
+        <version>0.1.5.0</version>
       </dependency>     
 <!--    implementation(project(":core:common:lib:keys-lib"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId> 
-        <artifactId>yospace-core-lib-keys</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId> 
+        <artifactId>youdatax-core-lib-keys</artifactId>
+        <version>0.1.5.0</version>
       </dependency>     
 <!--    implementation(project(":core:common:lib:policy-engine-lib"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-lib-policy-engine</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-lib-policy-engine</artifactId> 
+        <version>0.1.5.0</version>
       </dependency> 
 <!--    implementation(libs.bouncyCastle.bcpkixJdk18on)
     bouncyCastle-bcpkixJdk18on = { module = "org.bouncycastle:bcpkix-jdk18on", version.ref = "bouncyCastle-jdk18on" }-->

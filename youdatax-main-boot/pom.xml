@@ -2,28 +2,28 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.main</groupId>
   <artifactId>youdatax-main-boot</artifactId>
-  <version>0.0.5.0</version>
+  <version>0.1.6.0</version>
   <name>yospace-core-common-boot</name>
   <description>yospace-core-common-boot</description>
 
   <dependencies>
 <!--    api(project(":spi:common:boot-spi"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-spi-boot</artifactId>
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.core</groupId>
+        <artifactId>youdatax-core-spi-boot</artifactId>
+        <version>0.1.4.0</version>
       </dependency> 
 <!--    api(project(":spi:common:participant-context-single-spi"))-->
       <dependency>
-        <groupId>com.yospace.participantcontext</groupId>
-        <artifactId>yospace-participant-context-spi-single</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.participant</groupId>
+        <artifactId>youdatax-participant-context-spi-single</artifactId> 
+        <version>0.1.5.0</version>
       </dependency> 
 <!--    implementation(project(":core:common:lib:boot-lib"))-->
       <dependency>
-        <groupId>com.yospace.core</groupId>
-        <artifactId>yospace-core-lib-boot</artifactId> 
-        <version>0.0.3-SNAPSHOT</version>
+        <groupId>org.youdatax.main</groupId>
+        <artifactId>youdatax-main-lib-boot</artifactId> 
+        <version>0.1.6.0</version>
       </dependency> 
 <!--    implementation(libs.opentelemetry.api)  
 opentelemetry-api = { module = "io.opentelemetry:opentelemetry-api", version.ref = "opentelemetry" }-->
